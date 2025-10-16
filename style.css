@@ -1,0 +1,84 @@
+:root {
+  --brand-deep: #660024;
+  --brand-pink: #ff3374;
+  --bg: #faf7f8;
+  --text: #2b2b2b;
+  --text-muted: #555;
+  --white: #ffffff;
+  --radius: 14px;
+  --max-width: 1200px;
+  --font-sans: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  font-family: var(--font-sans);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: var(--max-width);
+  padding: 40px 20px;
+}
+
+h1, h2 {
+  color: var(--brand-deep);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+form {
+  background-color: var(--white);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  margin-bottom: 3rem;
+  transition: transform 0.2s ease;
+}
+
+form:hover {
+  transform: scale(1.01);
+}
+
+.form-label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.btn-primary {
+  background-color: var(--brand-deep);
+  border-color: var(--brand-deep);
+  border-radius: var(--radius);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-pink);
+  border-color: var(--brand-pink);
+  transform: scale(1.03);
+}
+
+.btn-secondary {
+  border-radius: var(--radius);
+}
+
+.form-control:focus {
+  border-color: var(--brand-pink);
+  box-shadow: 0 0 0 0.2rem rgba(255, 51, 116, 0.25);
+}
+
+.form-text {
+  color: var(--text-muted);
+}
+
+footer {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 20px;
+  font-size: 0.9rem;
+  background-color: #fff;
+  border-top: 1px solid #ddd;
+}
